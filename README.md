@@ -1,1 +1,1 @@
-index.html
+biodata.html → index.html
